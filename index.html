@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A beginner HTML website with examples of text,links,lists,tables and forms." />
+
+    <title>My First HTML Page</title>
+  </head>
+  <body>
+    <header>
+      <h1>MY FIRST HTML PAGE</h1>
+      <p>Im learning how to build website with html.</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="about.html">About Page</a>
+      </nav>
+      
+    </header>
+    <main>
+      <section id="about">
+        <!--main course content -->
+        <h2>About the course</h2>
+        <p>
+          HTML gives <strong>structure</strong>to every web page strong is used
+          to high light the important word
+        </p>
+        <p>
+          we will learn everything <em> step by step</em> em used different
+          fornt
+        </p>
+        <p>HTML<br />CSS<br />JAVA</p>
+        <p>br is used to get content in next next line</p>
+      </section>
+      <section>
+        <h2>un ordered list using ul</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JAVA</li>
+        </ul>
+      </section>
+      <h2>ordered list using ol</h2>
+      <ol>
+        <li>write the html</li>
+        <li>save the file</li>
+        <li>check the browser</li>
+      </ol>
+      <p>
+        <a
+          href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Read the MDN HTML guide
+        </a>
+      </p>
+      <section>
+        <h2>Techology overview</h2>
+        <table>
+          <caption>
+            Core web technologies
+          </caption>
+          <thread>
+            <tr>
+              <th scope="col">Technology</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thread>
+          <tbody>
+            <tr>
+              <td>HTML</td>
+              <td>Structure the content</td>
+            </tr>
+          </tbody>
+          <tr>
+            <td>Javascripts</td>
+            <td>Adds interactivity</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Styles the page</td>
+          </tr>
+        </table>
+      </section>
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" methid="post">
+          <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+          </p>
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="topic">Topic:</label>
+            <select id="topic" name="topic">
+              <option value="">Choose a topic</option>
+              <option value="html">HTML</option>
+              <option value="website">Website feedback</option>
+            </select>
+          </p>
+          <p>
+            <label for="message">Message:</label><br />
+            <textarea id="message" name="message"
+            rows="5" requires></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="updates" name="updates "/>
+            <lable for="updates">Send me website updates</lable>
+          </p>
+          <button type="submit">Send Messages</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>
+        Built while learning HTML.FOOTER USED TO PRINT AT BOTTOM OF THE PAGE
+      </p>
+    </footer>
+  </body>
+</html>
